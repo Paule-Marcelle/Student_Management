@@ -1,0 +1,7 @@
+#Environnement virtuel
+.venv/
+#Fichiers pythons compilés 
+_pycache_/
+
+#IDE 
+.vscode
